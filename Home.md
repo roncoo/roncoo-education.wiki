@@ -25,7 +25,7 @@
 
 ## 二、创建数据库
 ### 1、创建数据库
-### 2、连接数据库的配置文件在另一个项目，项目的地址:https://github.com/roncoo/roncoo-education-config，按照上面源码导入方法导入到本地
+### 2、连接数据库的配置文件在另一个项目，项目的地址:[https://github.com/roncoo/roncoo-education-config](https://github.com/roncoo/roncoo-education-config)，按照上面源码导入方法导入到本地
 
 ## 三、此项目需要Redis，若没有请自行安装
 
