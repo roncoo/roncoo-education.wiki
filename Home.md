@@ -1,6 +1,6 @@
 # 领课教育-领课网络在线教育系统
 ## 一、项目源码导入eclipse详细教程
-### [https://github.com/roncoo/roncoo-education/wiki/%E9%A1%B9%E7%9B%AE%E6%BA%90%E7%A0%81%E5%AF%BC%E5%85%A5](https://github.com/roncoo/roncoo-education/wiki/%E9%A1%B9%E7%9B%AE%E6%BA%90%E7%A0%81%E5%AF%BC%E5%85%A5)
+### [导入流程](https://github.com/roncoo/roncoo-education/wiki/%E9%A1%B9%E7%9B%AE%E6%BA%90%E7%A0%81%E5%AF%BC%E5%85%A5)
 
 ## 二、导入配置项目
 ### 项目地址
