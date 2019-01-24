@@ -19,7 +19,7 @@ https://github.com/roncoo/roncoo-education
 ### 五、项目配置
 #### [数据库配置](https://github.com/roncoo/roncoo-education/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E9%85%8D%E7%BD%AE)
 
-#### [redis配置](https://github.com/roncoo/roncoo-education/wiki/redis%E9%85%8D%E7%BD%AE)
+#### [Redis配置](https://github.com/roncoo/roncoo-education/wiki/redis%E9%85%8D%E7%BD%AE)
 
 ### 六、项目运行步骤
 #### [项目运行步骤](https://github.com/roncoo/roncoo-education/wiki/%E9%A1%B9%E7%9B%AE%E8%BF%90%E8%A1%8C%E6%AD%A5%E9%AA%A4)
