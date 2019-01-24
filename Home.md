@@ -9,7 +9,7 @@ https://github.com/roncoo/roncoo-education
 #### 项目地址
 [https://github.com/roncoo/roncoo-education-config](https://github.com/roncoo/roncoo-education-config)
 
-#### 导入方式(同步骤一)
+#### 导入流程(同步骤一)
 
 ### 三、创建数据库
 #### 数据库脚本请加群：826617734
