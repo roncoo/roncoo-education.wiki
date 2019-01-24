@@ -3,15 +3,13 @@
 #### 项目地址
 https://github.com/roncoo/roncoo-education
 
-#### 导入方式
 #### [导入流程](https://github.com/roncoo/roncoo-education/wiki/%E5%AF%BC%E5%85%A5%E6%B5%81%E7%A8%8B)
 
 ### 二、导入配置项目
 #### 项目地址
 [https://github.com/roncoo/roncoo-education-config](https://github.com/roncoo/roncoo-education-config)
 
-#### 导入方式
-同步骤一
+#### 导入方式(同步骤一)
 
 ### 三、创建数据库
 #### 数据库脚本请加群：826617734
