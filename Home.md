@@ -11,7 +11,7 @@ https://github.com/roncoo/roncoo-education
 [https://github.com/roncoo/roncoo-education-config](https://github.com/roncoo/roncoo-education-config)
 
 #### 导入方式
-与第一步一样
+同步骤一
 
 ### 三、创建数据库
 #### 数据库脚本请加群：826617734
