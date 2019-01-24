@@ -15,7 +15,7 @@
 ## 四、此项目需要Redis，若没有请自行安装
 
 ## 五、项目配置
-### 数据库配置
+### [数据库配置](https://github.com/roncoo/roncoo-education/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E9%85%8D%E7%BD%AE)
 
 ### redis配置
 
